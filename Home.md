@@ -75,6 +75,7 @@ The system should allow users to see inventory broken down in multiple ways:
 
 The application should have the ability to:
 
+- Track by case or box and individual quantities of items (e.g. 1 case of ensure may have 24 bottles – staff remove individual items)
 - Track inventory received from OSB  
 - Track inventory removed by staff  
 - Track inventory returned by staff  
@@ -82,7 +83,12 @@ The application should have the ability to:
 
 Regular CISB Staff Should Be Able To:
 - Update inventory count
+- Attach a form (e.g. packing slip from order received)
 
 Designated Staff Should Be Able To:
 - Access the backend of the tool (for purposes like reporting, etc.)  
 - Filter inventory data by product, category, province, team, office, and IDIR
+- Enter an estimated price
+
+Leadership Should Be Able To:
+- Access an audit log
