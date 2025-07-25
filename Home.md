@@ -32,6 +32,31 @@ A mobile and tablet friendly solution where staff can easily update inventory co
 
 ---
 
+## 🔐 Roles and Access
+
+### CISB Users
+
+#### Community Integration Specialists
+- Can receive an order  
+- Can remove items from storage  
+- Can return items to storage  
+- Can redistribute to another office  
+- Can complete an inventory count  
+
+#### Admin and Asset Administrators (AAA – 3 staff)
+- All permissions of CI Specialists  
+- Can remove and return inventory on behalf of someone else (e.g., CI Specialist or Supervisor)  
+
+#### Supervisors and Assistant Supervisors
+- All permissions of AAA  
+- Can override the inventory count in the event of a discrepancy  
+
+#### Managers of Service Delivery
+- All permissions of Supervisors  
+- Can override the inventory count in the event of a discrepancy  
+
+---
+
 ## 👓 Different Views
 
 The system should allow users to see inventory broken down in multiple ways:
@@ -81,14 +106,16 @@ The application should have the ability to:
 - Track inventory returned by staff  
 - Produce reports and export data in an Excel book or similar (not PDF reports)
 
-Regular CISB Staff Should Be Able To:
-- Update inventory count
-- Attach a form (e.g. packing slip from order received)
+---
 
-Designated Staff Should Be Able To:
+### Regular CISB Staff Should Be Able To:
+- Update inventory count  
+- Attach a form (e.g. packing slip from order received)  
+
+### Designated Staff Should Be Able To:
 - Access the backend of the tool (for purposes like reporting, etc.)  
-- Filter inventory data by product, category, province, team, office, and IDIR
-- Enter an estimated price
+- Filter inventory data by product, category, province, team, office, and IDIR  
+- Enter an estimated price  
 
-Leadership Should Be Able To:
+### Leadership Should Be Able To:
 - Access an audit log
