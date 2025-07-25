@@ -10,6 +10,8 @@
 **Current:**  
 Individual team inventory Excel workbooks are uploaded to a SharePoint – these documents are used minimally and inconsistently.
 
+
+
 **Future:**  
 A mobile and tablet friendly solution where staff can easily update inventory counts. The solution will easily be able to get a provincial view of inventory, a team view, an office view, and a view by product. The qualified receiver can add incoming items from the centralized purchasing team, and CISB staff will update the inventory when they add or remove items.
 
