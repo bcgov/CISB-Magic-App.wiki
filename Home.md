@@ -61,14 +61,11 @@ The system should allow users to see inventory broken down in multiple ways:
 ### 🔍 Audit Log Fields
 
 1. **Date**  
-   Represents the date on which the inventory tracking was done by the CI Specialist user  
-   *May only be part of the audit log*
+   Represents the date on which the inventory tracking was done by the CI Specialist user 
 
 2. **Reconciled By (IDIR)**  
-   *May only be part of the audit log*
 
 3. **Notes**  
-   *May only be part of the audit log*
 
 ---
 
@@ -81,13 +78,9 @@ The application should have the ability to:
 - Track inventory returned by staff  
 - Produce reports and export data in an Excel book or similar (not PDF reports)
 
----
-
-## 🔧 Permissions
-
-### Regular CISB Staff Should Be Able To:
+Regular CISB Staff Should Be Able To:
 - Update inventory count
 
-### Designated Staff Should Be Able To:
+Designated Staff Should Be Able To:
 - Access the backend of the tool (for purposes like reporting, etc.)  
 - Filter inventory data by product, category, province, team, office, and IDIR
