@@ -105,6 +105,7 @@ The application should have the ability to:
 - Track inventory removed by staff  
 - Track inventory returned by staff  
 - Produce reports and export data in an Excel book or similar (not PDF reports)
+- Support Role based access (CI Specialists, Managers, AAA, etc)
 
 ---
 
